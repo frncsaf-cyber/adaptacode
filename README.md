@@ -50,3 +50,6 @@ Prototipo funcional de una plataforma web para aprender programación en **JavaS
 - `Documentacion_AdaptaCode.md` — documentación funcional/técnica
 - `Avance_AdaptaCode_explicacion.pdf` — explicación del avance
 - `capturas_adaptacode/` — capturas de pantalla del prototipo
+- `docs/arquitectura.md` — arquitectura del sistema completo, tutor híbrido y diagrama ER
+- `docs/schema.sql` — esquema de base de datos en MySQL 8
+- `docs/api-contract.md` — contrato de API REST (`/api/v1`)
