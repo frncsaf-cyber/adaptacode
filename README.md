@@ -52,4 +52,6 @@ Prototipo funcional de una plataforma web para aprender programación en **JavaS
 - `capturas_adaptacode/` — capturas de pantalla del prototipo
 - `docs/arquitectura.md` — arquitectura del sistema completo, tutor híbrido y diagrama ER
 - `docs/schema.sql` — esquema de base de datos en MySQL 8
+- `docs/seed.sql` — datos semilla en MySQL (usuarios demo, curso y 18 ejercicios)
 - `docs/api-contract.md` — contrato de API REST (`/api/v1`)
+- `backend/` — API REST en Spring Boot 3 + MySQL 8 + Flyway + JWT + Tutor Híbrido
